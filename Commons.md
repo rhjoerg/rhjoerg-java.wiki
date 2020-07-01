@@ -2,4 +2,4 @@
 
 ## Annotations
 
-- [Annotation-Proxies](Commons:-Annotation-Proxies)
+- [Annotation-Proxies](Commons-Annotation-Proxies)
